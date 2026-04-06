@@ -1,14 +1,14 @@
 class Temperatura
 {
-  public decimal valorEmCelsius;
+  public decimal valorEmFahrenheit;
 
-  public Temperatura(decimal valorCelcius)
+  public Temperatura(decimal valorFahrenheit)
   {
-    this.valorEmCelsius = valorCelcius;
+    this.valorEmFahrenheit = valorFahrenheit;
   }
 
-  public decimal ParaFahrenheit()
+  public decimal ParaCelcius()
   {
-    return (9m / 5m * valorEmCelsius) + 32;
+    return 5m / 9m * (valorEmFahrenheit - 32);
   }
 }
