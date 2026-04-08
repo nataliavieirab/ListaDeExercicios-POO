@@ -7,9 +7,9 @@ class CaixaRetangular
 
   public CaixaRetangular(decimal cm, decimal lg, decimal alt)
   {
-    this.comprimento = cm;
-    this.largura = lg;
-    this.altura = alt;
+    comprimento = cm;
+    largura = lg;
+    altura = alt;
   }
   public decimal CalcularVolume()
   {
