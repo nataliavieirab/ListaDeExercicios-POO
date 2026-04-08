@@ -11,10 +11,9 @@ class CaixaRetangular
     this.largura = lg;
     this.altura = alt;
   }
-  public void CalcularVolume()
+  public decimal CalcularVolume()
   {
-    volume = comprimento * largura * altura;
-    Console.WriteLine($"\nO volume da caixa retangular é: {volume} cm³");
+    return comprimento * largura * altura;
   }
 
 }

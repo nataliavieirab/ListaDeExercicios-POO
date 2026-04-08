@@ -14,7 +14,9 @@ class Program
     decimal altura = Convert.ToDecimal(Console.ReadLine());
 
     CaixaRetangular caixaRetangular = new CaixaRetangular(comprimento, largura, altura);
-    caixaRetangular.CalcularVolume();
+
+    decimal volume = caixaRetangular.CalcularVolume();
+    Console.WriteLine($"\nO volume da caixa retangular é: {volume} cm³");
 
     Console.ReadLine();
   }
