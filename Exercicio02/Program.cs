@@ -4,7 +4,7 @@ class Program
 {
   static void Main(string[] args)
   {
-    Console.Write("Digite a temperatura em Celsius: ");
+    Console.Write("Digite a temperatura em Fahrenheint: ");
     decimal valorFahrenheit = Convert.ToDecimal(Console.ReadLine());
 
     Temperatura temperatura = new Temperatura(valorFahrenheit);
